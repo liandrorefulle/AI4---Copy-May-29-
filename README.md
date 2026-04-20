@@ -53,10 +53,10 @@ Machine Project 4/
 ## Quickstart
 
 ### 1. Clone the repo
-Clone into the `machine project/` directory so that `notebooks/` sits alongside `Video Dataset/` and `CSV Dataset/`:
+Clone into the `Machine Project 4/` directory so that `Notebooks/` sits alongside `Video Dataset/` and `CSV Dataset/`:
 
 ```bash
-cd "machine project"
+cd "Machine Project 4"
 git clone https://github.com/Sakurakaze26/Notebooks.git
 ```
 
