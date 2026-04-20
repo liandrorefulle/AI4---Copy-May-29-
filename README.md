@@ -57,7 +57,7 @@ Clone into the `machine project/` directory so that `notebooks/` sits alongside 
 
 ```bash
 cd "machine project"
-git clone https://github.com/<your-org>/drowsiness-detection.git notebooks
+git clone https://github.com/Sakurakaze26/Notebooks.git
 ```
 
 ### 2. Install dependencies (Subject to change)
